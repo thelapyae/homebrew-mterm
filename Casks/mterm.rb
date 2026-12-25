@@ -1,8 +1,8 @@
 cask "mterm" do
   arch arm: "arm64"
 
-  version "1.0.12"
-  sha256 "c043f04e224446ba0f06857fe30d6d738e5636593369148eb6a3fce6c219ad28"
+  version "1.0.13"
+  sha256 "0315b0e19c45e989012d573351914030133d2d65e881f8e48d14865276664770"
 
   url "https://mterm.thelapyae.com/downloads/mterm-#{version}-macos-#{arch}.zip"
   name "mterm"
